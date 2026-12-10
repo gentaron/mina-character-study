@@ -1,35 +1,25 @@
-# game-of-mina
+# ミナ・エウレカ 人物資料の試作
 
-> A HTML project by gentaron
+## 対象
 
-## Overview
+架空の人物ミナ・エウレカを紹介する静的サイトの試作です。画面と表示内容を `index.html` に収録しています。
 
-This is a HTML project. Please see the source code for details.
+## ローカル確認
 
-## Tech Stack
-
-- Language: HTML
-- Architecture: flat
-
-## Getting Started
-
-```bash
-git clone https://github.com/gentaron/game-of-mina.git
-cd game-of-mina
+```sh
+python3 -m http.server 8000
 ```
 
-## License
+`http://localhost:8000/index.html` を開きます。
 
-MIT
+## ライセンス
 
-<!-- ecosystem:begin (自動生成: gentaron/infocollect の ecosystem/registry.json から。手で直さない) -->
+[MIT ライセンス](LICENSE)を参照してください。
 
-## つながり
+<!-- ecosystem:begin -->
 
-gentaron のリポジトリ群のうち **遊びと実験** の一つ。キャラクターサイトの試作。
+## 関連する実装
 
-- **同じ島**: [fpsgame](https://github.com/gentaron/fpsgame)、[1million](https://github.com/gentaron/1million)、[hennanotes](https://github.com/gentaron/hennanotes)、[minagal](https://github.com/gentaron/minagal)、[OCAI](https://github.com/gentaron/OCAI)
-
-全体の地図 → [ecosystem](https://github.com/gentaron/infocollect/blob/HEAD/ecosystem/README.md)
+`fpsgame`、`agent-simulation-records`、`hennanotes`、`mina-illustration-catalogue`、`OCAI`。
 
 <!-- ecosystem:end -->
